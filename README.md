@@ -4,8 +4,8 @@
   - Faço faculdade na Universidade Positivo(8 periodo).
   - Estou começando minha carreira como programador.
   - Tenho o objetivo de conhecer todos os ramos dessa area.
-  - Atualmente trabalhando com desenvolvimento web (PHP, SCSS, JS)
-  - Linguagens: C, C#, Pyhton, JAVA, Java-Script(Node.js), TypeScript(React) e Assembly.   
+  - Atualmente trabalhando com desenvolvimento web 
+  - Linguagens: C, C#, Pyhton, JAVA, Java-Script(Node.js) e TypeScript(React).   
 <picture>
   <source
     srcset="https://github-readme-stats.vercel.app/api?username=FelipeUemura11&show_icons=true&theme=dark"
