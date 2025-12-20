@@ -1,10 +1,10 @@
 ## ═════════════════════ஜ۩۞۩ஜ══════════════════════  ••••••••••••••••••••••••••● 𝓦𝒆𝓵𝓬𝓸𝓶𝒆 𝓽𝓸 𝓶𝔂 𝓹𝓻𝓸𝒇𝓲𝓵𝒆 ●••••••••••••••••••••••  ═════════════════════ஜ۩۞۩ஜ══════════════════════
 ## 
-  - Olá, sou o Felipe Uemura, tenho 20 anos e estudo Ciência da Computação.
-  - Faço faculdade na Universidade Positivo(6 periodo).
+  - Olá, sou o Felipe Uemura, tenho 21 anos e estudo Ciência da Computação.
+  - Faço faculdade na Universidade Positivo(8 periodo).
   - Estou começando minha carreira como programador.
   - Tenho o objetivo de conhecer todos os ramos dessa area.
-  - Atualmente mechendo com React-TypeScript e HTML/CSS
+  - Atualmente trabalhando com desenvolvimento web (PHP, SCSS, JS)
   - Linguagens: C, C#, Pyhton, JAVA, Java-Script(Node.js), TypeScript(React) e Assembly.   
 <picture>
   <source
