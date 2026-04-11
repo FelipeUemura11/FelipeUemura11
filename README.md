@@ -1,5 +1,6 @@
-## ═════════════════════ஜ۩۞۩ஜ══════════════════════  ••••••••••••••••••••••••••● 𝓦𝒆𝓵𝓬𝓸𝓶𝒆 𝓽𝓸 𝓶𝔂 𝓹𝓻𝓸𝒇𝓲𝓵𝒆 ●••••••••••••••••••••••  ═════════════════════ஜ۩۞۩ஜ══════════════════════
 ## 
+   𝓦𝒆𝓵𝓬𝓸𝓶𝒆 𝓽𝓸 𝓶𝔂 𝓹𝓻𝓸𝒇𝓲𝓵𝒆
+   ## 
   - Olá, sou o Felipe Uemura, tenho 21 anos e estudo Ciência da Computação.
   - Faço faculdade na Universidade Positivo(7 periodo).
   - Estou começando minha carreira como programador.
