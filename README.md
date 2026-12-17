@@ -4,7 +4,7 @@
 
 Desenvolvedor full stack com experiência como desenvolvedor júnior em empresa de tecnologia, atuando em desenvolvimento web e correção de bugs em uma plataforma de arquitetura B2B2C (Node.js, Express, GraphQL/Apollo Server), além de projetos freelance.
 
-Tenho interesse em desenvolvimento web, arquitetura de software, automação, inteligência artificial e criptografia — e estou aberto a oportunidades como desenvolvedor júnior full stack ou automação.
+Tenho interesse em desenvolvimento web, arquitetura de software, automação e inteligência artificial — e estou aberto a oportunidades como desenvolvedor júnior full stack ou automação.
       
        
 ## Tecnologias
